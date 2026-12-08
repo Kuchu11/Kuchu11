@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 610" width="500" height="610" fill="none">
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#f4fcff"/>
+      <stop offset="1" stop-color="#e3f2f7"/>
+    </linearGradient>
+    <linearGradient id="btnBg" x1="0" y1="0" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#0369a1"/>
+      <stop offset="1" stop-color="#1e40af"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="btnGlow" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="1.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="496" height="606" rx="14" fill="url(#panelBg)" stroke="#086e86" stroke-opacity="0.35" stroke-width="1.2"/>
+  <rect x="3" y="3" width="494" height="604" rx="13" fill="none" stroke="#086e86" stroke-opacity="0.06" stroke-width="10"/>
+  <text x="34" y="72" font-family="'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif, 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji'" font-size="27" font-weight="700" fill="#086e86">Olá, bom te ver por aqui! 👋</text>
+  <line x1="34" y1="98" x2="466" y2="98" stroke="#23869b" stroke-opacity="0.25" stroke-width="1"/>
+  <g font-family="'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" fill="#203c50">
+    <text x="34" y="150">Me chamo <tspan font-weight="600" fill="#143b52">Wesley Campêlo</tspan>, desenvolvedor de</text>
+    <text x="34" y="179">software em formação pela <tspan font-weight="600" fill="#143b52">Unifor</tspan>.</text>
+
+    <text x="34" y="236">Atualmente, dedico meu tempo construindo</text>
+    <text x="34" y="265">aplicações modernas voltadas para a <tspan font-weight="600" fill="#086e86">Web</tspan> e</text>
+    <text x="34" y="294">explorando como a <tspan font-weight="600" fill="#086e86">Inteligência Artificial</tspan></text>
+    <text x="34" y="323">pode potencializar a escrita de código e a</text>
+    <text x="34" y="352">produtividade no dia a dia.</text>
+
+    <text x="34" y="409">Fique à vontade para explorar meus repositórios</text>
+    <text x="34" y="438">abaixo ou me chamar para trocar uma ideia!</text>
+  </g>
+  <line x1="34" y1="508" x2="466" y2="508" stroke="#23869b" stroke-opacity="0.25" stroke-width="1"/>
+  <g filter="url(#btnGlow)">
+    <rect x="34" y="530" width="158" height="46" rx="10" fill="url(#btnBg)" stroke="#1976a4" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(58,543) scale(0.8333)" fill="#ffffff">
+    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+  </g>
+  <text x="88" y="559" font-family="'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">LinkedIn</text>
+</svg>
