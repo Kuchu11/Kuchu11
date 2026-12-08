@@ -1,1 +1,34 @@
-<div align="center"> <img src="banner.svg" alt="Wesley Amorim - Deep Ocean Developer" width="100%" /> <p align="center"> <img src="sereia.gif" width="300" align="top" alt="Sereia sob a lua" /> &nbsp; <a href="https://www.linkedin.com/in/wesley-campelo-640441385" target="_blank"> <img src="painel.svg" width="440" align="top" alt="Wesley Amorim: Desenvolvedor de Software em formação pela Unifor, construindo aplicações modernas com foco em tecnologias Web e otimizando o fluxo de desenvolvimento com IA. LinkedIn." /> </a> </p> <img src="divisoria.svg" alt="" width="100%" /> <img src="tecnologias.svg" alt="Tecnologias e Ferramentas: JavaScript, HTML5, CSS3, Git, Python, SQL" width="100%" /> <!-- PROJETOS: adicionar a seção aqui no final, quando tudo estiver pronto --> </div>
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner.svg">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+    <img src="banner.svg" alt="Deep Ocean Developer" width="100%">
+  </picture>
+
+  <p align="center">
+    <img src="sereia.gif" width="300" align="top" alt="Sereia sob a lua">
+    &nbsp;
+    <a href="https://www.linkedin.com/in/wesley-campelo-640441385">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="painel.svg">
+        <source media="(prefers-color-scheme: light)" srcset="painel-light.svg">
+        <img src="painel.svg" width="440" align="top" alt="Wesley Campêlo - Apresentação">
+      </picture>
+    </a>
+  </p>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="divisoria.svg">
+    <source media="(prefers-color-scheme: light)" srcset="divisoria-light.svg">
+    <img src="divisoria.svg" width="100%" alt="">
+  </picture>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="tecnologias.svg">
+    <source media="(prefers-color-scheme: light)" srcset="tecnologias-light.svg">
+    <img src="tecnologias.svg" width="100%" alt="Tecnologias e Ferramentas">
+  </picture>
+
+</div>
